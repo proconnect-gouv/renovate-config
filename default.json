@@ -6,7 +6,7 @@
     ":prHourlyLimit4",
     ":timezone(Europe/Paris)",
     "customManagers:dockerfileVersions",
-    "helpers:pinGitHubActionDigests",
+    "helpers:pinGitHubActionDigestsToSemver",
     "schedule:weekly"
   ],
   "commitMessageAction": "⬆️ Bump",
