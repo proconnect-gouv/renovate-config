@@ -32,6 +32,38 @@
       "matchUpdateTypes": ["digest"]
     },
     {
+      "groupName": "changesets",
+      "matchPackageNames": ["@changesets/**"]
+    },
+    {
+      "groupName": "drizzle",
+      "matchPackageNames": ["drizzle-kit", "drizzle-orm"]
+    },
+    {
+      "groupName": "hono",
+      "matchPackageNames": ["@hono/**", "hono"]
+    },
+    {
+      "groupName": "kitajs",
+      "matchPackageNames": ["@kitajs/**"]
+    },
+    {
+      "groupName": "maildev",
+      "matchPackageNames": ["*maildev*"]
+    },
+    {
+      "groupName": "moment",
+      "matchPackageNames": ["moment", "moment-timezone"]
+    },
+    {
+      "groupName": "openapi-ts",
+      "matchPackageNames": ["openapi-fetch", "openapi-typescript"]
+    },
+    {
+      "groupName": "prettier",
+      "matchPackageNames": ["prettier", "prettier-plugin-*"]
+    },
+    {
       "groupName": "proconnect-gouv",
       "matchPackageNames": ["@proconnect-gouv/**"]
     },
@@ -39,6 +71,10 @@
       "groupName": "proconnect-gouv/release-action",
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["proconnect-gouv/release-action"]
+    },
+    {
+      "groupName": "simplewebauthn",
+      "matchPackageNames": ["@simplewebauthn/**"]
     },
     {
       "matchPackageNames": [
