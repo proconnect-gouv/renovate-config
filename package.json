@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "prettier": "3.10.1",
-    "renovate": "44.264.1"
+    "renovate": "45.54.6"
   },
   "prettier": {}
 }
